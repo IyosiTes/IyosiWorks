@@ -4,84 +4,89 @@
 }
 
 .page-header {
-  padding: 72px 0 64px;
-  border-bottom: var(--border);
+  padding: 36px 0 28px;
 }
 
 .page-header h1 {
-  margin: 24px 0;
+  margin: 0 0 16px;
 
-  font-size: clamp(48px, 7vw, 96px);
-  line-height: 0.9;
-  letter-spacing: -0.05em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1;
+  letter-spacing: 0;
 }
 
 .page-header > p:last-child {
-  max-width: 600px;
+  max-width: 620px;
 
   margin: 0;
 
-  color: var(--color-muted);
+  color: #000000;
 
-  font-size: 18px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .work-list {
-  border-bottom: var(--border);
+  margin-top: 20px;
 }
 
 .work-item {
   display: grid;
-  grid-template-columns: 70px minmax(0, 1fr) 120px;
-  gap: 32px;
+  grid-template-columns: 50px minmax(0, 1fr) 100px;
+  gap: 20px;
   align-items: start;
 
-  padding: 40px 0;
-
-  border-bottom: var(--border);
+  padding: 18px 0;
 }
 
 .work-number {
-  color: var(--color-muted);
+  color: #555555;
 
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
 }
 
 .work-info h2 {
   margin: 0;
 
-  font-size: 28px;
-  letter-spacing: -0.02em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 0;
 }
 
 .work-info p {
-  max-width: 600px;
+  max-width: 620px;
 
-  margin: 12px 0;
+  margin: 6px 0 8px;
 
-  color: var(--color-muted);
+  color: #000000;
 
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .work-stack {
-  color: var(--color-muted);
+  color: #555555;
 
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
 }
 
 .work-item > a {
   justify-self: end;
 
-  font-family: var(--font-mono);
-  font-size: 11px;
+  color: #0000ee;
+
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
+
+  text-decoration: underline;
 }
 
 .work-item > a:hover {
-  color: var(--color-signal);
+  color: #ff0000;
 }
 
 @media (max-width: 700px) {
@@ -89,13 +94,20 @@
     width: min(calc(100% - 32px), var(--content-width));
   }
 
+  .page-header {
+    padding: 28px 0 22px;
+  }
+
   .work-item {
-    grid-template-columns: 40px 1fr;
-    gap: 16px;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+
+    padding: 14px 0;
   }
 
   .work-item > a {
     grid-column: 2;
+
     justify-self: start;
   }
 }
