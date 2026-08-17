@@ -15,27 +15,55 @@
 @import "./now.css";
 @import "./contact.css";
 body {
-  background: var(--color-paper);
-  color: var(--color-ink);
-  font-family: var(--font-sans);
-  line-height: 1.5;
-}
+  background: #ffffff;
+  color: #000000;
 
-::selection {
-  background: var(--color-ink);
-  color: var(--color-paper);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.4;
 }
 
 a {
-  text-decoration: none;
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551a8b;
 }
 
 a:hover {
-  color: var(--color-signal);
+  color: #ff0000;
+}
+
+a:active {
+  color: #ff0000;
+}
+
+::selection {
+  background: #000080;
+  color: #ffffff;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: "Times New Roman", Times, serif;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #808080;
+}
+
+code,
+pre {
+  font-family: "Courier New", Courier, monospace;
 }
 
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid var(--color-signal);
-  outline-offset: 4px;
+  outline: 1px dotted #000000;
+  outline-offset: 2px;
 }
