@@ -1,71 +1,69 @@
 .current-status {
-  padding: var(--space-7) 0;
-  border-bottom: var(--border);
+  padding: 28px 0;
 }
 
 .section-label {
   margin: 0;
 
-  font-family: var(--font-mono);
+  font-family: "Courier New", Courier, monospace;
   font-size: 12px;
-  letter-spacing: 0.05em;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 .status-projects {
-  margin-top: var(--space-5);
+  margin-top: 16px;
 }
 
 .status-project {
   display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: var(--space-4);
+  grid-template-columns: 180px 1fr;
+  gap: 20px;
 
-  padding: var(--space-4) 0;
-
-  border-top: 1px solid var(--color-muted);
-}
-
-.status-project:first-child {
-  border-top: var(--border);
+  padding: 10px 0;
 }
 
 .status-number {
   margin: 0;
 
-  font-family: var(--font-mono);
-  font-size: 13px;
+  color: #555555;
+
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
   font-weight: 700;
 }
 
 .status-description {
+  max-width: 680px;
+
   margin: 0;
 
-  max-width: 600px;
+  color: #000000;
 
-  color: var(--color-muted);
   font-size: 16px;
+  line-height: 1.45;
 }
 
 .system-details {
   display: flex;
-  gap: var(--space-6);
+  gap: 28px;
 
-  margin-top: var(--space-5);
-  padding-top: var(--space-4);
+  margin-top: 16px;
+  padding-top: 10px;
 
-  border-top: var(--border);
+  border-top: 1px solid #cccccc;
 
-  font-family: var(--font-mono);
+  font-family: "Courier New", Courier, monospace;
   font-size: 11px;
 }
 
 .system-details div {
   display: flex;
-  gap: var(--space-2);
+  gap: 7px;
 }
 
 .system-details span {
-  color: var(--color-muted);
+  color: #555555;
 }
 
 .system-details strong {
@@ -74,16 +72,18 @@
 
 @media (max-width: 700px) {
   .current-status {
-    padding: var(--space-6) 0;
+    padding: 24px 0;
   }
 
   .status-project {
     grid-template-columns: 1fr;
-    gap: var(--space-2);
+    gap: 3px;
+
+    padding: 8px 0;
   }
 
   .system-details {
     flex-direction: column;
-    gap: var(--space-2);
+    gap: 6px;
   }
 }
