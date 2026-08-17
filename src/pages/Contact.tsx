@@ -61,6 +61,9 @@ function Contact() {
           >
             TELEGRAM →
           </a>
+        <a href="tel:+251964172402">
+  +251 964 172 402 →
+</a>
         </div>
       </section>
 
