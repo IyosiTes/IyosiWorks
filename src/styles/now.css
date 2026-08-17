@@ -5,38 +5,38 @@
 
 .now-section {
   display: grid;
-  grid-template-columns: 200px minmax(0, 720px);
+  grid-template-columns: 180px minmax(0, 720px);
   justify-content: space-between;
-  gap: 48px;
+  gap: 40px;
 
-  padding: 72px 0;
-
-  border-bottom: var(--border);
+  padding: 36px 0;
 }
 
 .now-content h2 {
   margin: 0;
 
-  font-size: 28px;
-  letter-spacing: -0.02em;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 0;
 }
 
 .now-content p {
   max-width: 620px;
 
-  margin: 20px 0;
+  margin: 12px 0;
 
-  color: var(--color-muted);
+  color: var(--color-ink);
 
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.55;
 }
 
 .now-content span {
   color: var(--color-muted);
 
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.6;
 }
 
@@ -47,8 +47,8 @@
 
   .now-section {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 14px;
 
-    padding: 56px 0;
+    padding: 28px 0;
   }
 }
