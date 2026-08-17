@@ -2,23 +2,22 @@
   width: min(calc(100% - 40px), var(--content-width));
   margin-inline: auto;
 
-  padding: var(--space-5) 0 var(--space-4);
-
-  border-top: var(--border);
+  padding: 24px 0 20px;
 
   font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.03em;
+  font-size: 11px;
 }
 
 .footer-main {
   display: flex;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: 20px;
 }
 
 .footer-main a {
-  position: relative;
+  color: var(--color-link);
+
+  text-decoration: underline;
 }
 
 .footer-main a:hover {
@@ -29,7 +28,7 @@
   display: flex;
   justify-content: space-between;
 
-  margin-top: var(--space-4);
+  margin-top: 10px;
 
   color: var(--color-muted);
 }
@@ -42,6 +41,6 @@
   .footer-main,
   .footer-system {
     flex-direction: column;
-    gap: var(--space-2);
+    gap: 6px;
   }
 }
