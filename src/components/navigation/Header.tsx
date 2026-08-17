@@ -4,7 +4,7 @@ function Header() {
   return (
     <header className="site-header">
       <Link to="/" className="site-logo">
-        EYOSIAS.TES
+        IyosiTes
       </Link>
 
       <nav className="site-nav" aria-label="Main navigation">
