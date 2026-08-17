@@ -1,78 +1,89 @@
 .about-page {
-  width: min(calc(100% - 48px), 1280px);
+  width: min(calc(100% - 40px), var(--content-width));
   margin-inline: auto;
 }
 
 .about-section {
   display: grid;
-  grid-template-columns: 200px minmax(0, 720px);
-  justify-content: space-between;
-  gap: 48px;
+  grid-template-columns: 150px minmax(0, 760px);
+  gap: 32px;
 
-  padding: 88px 0;
-
-  border-bottom: var(--border);
+  padding: 36px 0;
 }
 
 .about-content {
-  max-width: 720px;
+  max-width: 760px;
 }
 
 .about-lead {
+  max-width: 680px;
+
   margin: 0;
 
-  font-size: clamp(21px, 2.2vw, 29px);
-  line-height: 1.4;
-  letter-spacing: -0.015em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(21px, 2.2vw, 28px);
+  line-height: 1.35;
 }
 
 .about-content > p:not(.about-lead) {
-  max-width: 620px;
+  max-width: 680px;
 
-  margin: 28px 0 0;
+  margin: 16px 0 0;
 
-  color: var(--color-muted);
+  color: #222222;
 
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.6;
 }
 
 .about-list {
-  border-top: var(--border);
+  max-width: 680px;
+
+  margin-top: 4px;
 }
 
 .about-list div {
   display: grid;
-  grid-template-columns: 48px 1fr;
-  gap: 24px;
+  grid-template-columns: 40px 1fr;
+  gap: 14px;
 
-  padding: 20px 0;
-
-  border-bottom: 1px solid var(--color-muted);
+  padding: 7px 0;
 }
 
 .about-list span {
-  color: var(--color-muted);
+  color: #666666;
 
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
 }
 
 .about-list strong {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+  font-weight: 700;
 }
 
 @media (max-width: 700px) {
   .about-page {
-    width: min(calc(100% - 32px), var(--content-width));
+    width: min(calc(100% - 20px), var(--content-width));
   }
 
   .about-section {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 10px;
 
-    padding: 64px 0;
+    padding: 28px 0;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .about-content > p:not(.about-lead) {
+    max-width: 100%;
+  }
+
+  .about-list {
+    margin-top: 4px;
   }
 }
