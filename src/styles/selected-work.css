@@ -1,0 +1,108 @@
+.selected-work {
+  padding: var(--space-7) 0;
+}
+
+.project-list {
+  margin-top: var(--space-5);
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: var(--space-4);
+
+  padding: var(--space-5) 0;
+
+  border-top: var(--border);
+}
+
+.project-number {
+  color: var(--color-muted);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.project-content h3 {
+  margin: 0;
+
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.project-description {
+  max-width: 620px;
+
+  margin: var(--space-2) 0 0;
+
+  color: var(--color-muted);
+  font-size: 16px;
+}
+
+.project-stack {
+  margin: var(--space-3) 0 0;
+
+  color: var(--color-muted);
+
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.project-action {
+  align-self: center;
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.project-action a {
+  position: relative;
+}
+
+.project-action a::after,
+.work-footer a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+
+  width: 0;
+  height: 1px;
+
+  background: var(--color-signal);
+
+  transition: width var(--transition-fast);
+}
+
+.project-action a:hover::after,
+.work-footer a:hover::after {
+  width: 100%;
+}
+
+.work-footer {
+  position: relative;
+
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.work-footer a {
+  position: relative;
+}
+
+@media (max-width: 700px) {
+  .project-row {
+    grid-template-columns: 40px 1fr;
+  }
+
+  .project-action {
+    grid-column: 2;
+    align-self: start;
+    margin-top: var(--space-2);
+  }
+}
