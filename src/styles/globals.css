@@ -1,6 +1,19 @@
 @import "./variables.css";
 @import "./reset.css";
-
+@import "./layout.css";
+@import "./hero.css";
+@import "./current-status.css";
+@import "./selected-work.css";
+@import "./about-preview.css";
+@import "./technical-focus.css";
+@import "./contact-cta.css";
+@import "./footer.css";
+@import "./project-page.css";
+@import "./work.css";
+@import "./stack.css";
+@import "./about.css";
+@import "./now.css";
+@import "./contact.css";
 body {
   background: var(--color-paper);
   color: var(--color-ink);
