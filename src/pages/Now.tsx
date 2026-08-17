@@ -56,7 +56,7 @@ function Now() {
         </div>
 
         <div className="now-content">
-          <h2>REMOTE WORK</h2>
+          <h2>YOUR OPEN ROLE</h2>
 
           <p>
             Looking for opportunities where I can contribute
