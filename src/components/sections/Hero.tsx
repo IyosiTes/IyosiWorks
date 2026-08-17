@@ -29,7 +29,7 @@ function Hero() {
         </Link>
 
         <a
-          href="/cv/Eyosias-Tesfaye-CV.pdf"
+          href="/public/cv/Eyosias_Tesfaye-CV.pdf"
           className="hero-action hero-action-secondary"
           download
         >
