@@ -43,32 +43,37 @@ function About() {
         </div>
 
         <div className="about-content">
-          <div className="about-list">
-            <div>
-              <span>01</span>
-              <strong>START WITH THE PROBLEM</strong>
-            </div>
+        <div className="about-list">
+  <div>
+    <span>01</span>
+    <strong>SEE THE PROBLEM</strong>
+  </div>
 
-            <div>
-              <span>02</span>
-              <strong>DESIGN THE SYSTEM</strong>
-            </div>
+  <div>
+    <span>02</span>
+    <strong>ASK QUESTIONS</strong>
+  </div>
 
-            <div>
-              <span>03</span>
-              <strong>BUILD &amp; TEST</strong>
-            </div>
+  <div>
+    <span>03</span>
+    <strong>THINK LIKE THE USER</strong>
+  </div>
 
-            <div>
-              <span>04</span>
-              <strong>MEASURE &amp; IMPROVE</strong>
-            </div>
+  <div>
+    <span>04</span>
+    <strong>THINK BACKWARDS</strong>
+  </div>
 
-            <div>
-              <span>05</span>
-              <strong>SHIP</strong>
-            </div>
-          </div>
+  <div>
+    <span>05</span>
+    <strong>BUILD &amp; TEST</strong>
+  </div>
+
+  <div>
+    <span>06</span>
+    <strong>MAINTAIN &amp; IMPROVE</strong>
+  </div>
+</div>
         </div>
       </section>
 
