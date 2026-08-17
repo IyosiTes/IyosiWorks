@@ -51,7 +51,7 @@ function ContactCTA() {
         </a>
 
         <a
-          href="/cv/Eyosias-Tesfaye-CV.pdf"
+          href="/cv/Eyosias_Tesfaye-CV.pdf"
           download
         >
           DOWNLOAD CV
