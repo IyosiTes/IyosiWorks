@@ -1,25 +1,56 @@
 :root {
-  --color-paper: #f4f1e8;
-  --color-ink: #111111;
-  --color-muted: #6b6b63;
-  --color-signal: #c63c2f;
+  /* ─────────────────────────────
+     CORE COLORS
+     ───────────────────────────── */
+
+  --color-paper: #ffffff;
+  --color-ink: #000000;
+  --color-muted: #555555;
+  --color-signal: #ff0000;
+  --color-link: #0000ee;
+
+
+  /* ─────────────────────────────
+     TYPOGRAPHY
+     ───────────────────────────── */
 
   --font-sans: Arial, Helvetica, sans-serif;
-  --font-mono: "Courier New", monospace;
+  --font-serif: "Times New Roman", Times, serif;
+  --font-mono: "Courier New", Courier, monospace;
 
-  --space-1: 8px;
-  --space-2: 16px;
-  --space-3: 24px;
-  --space-4: 32px;
-  --space-5: 48px;
-  --space-6: 64px;
-  --space-7: 96px;
-  --space-8: 128px;
+
+  /* ─────────────────────────────
+     SPACING
+     ───────────────────────────── */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+
+  /* ─────────────────────────────
+     LAYOUT
+     ───────────────────────────── */
 
   --content-width: 1200px;
 
-  --border: 1px solid var(--color-ink);
 
-  --transition-fast: 180ms ease;
-  --transition-normal: 280ms ease;
+  /* ─────────────────────────────
+     BORDERS
+     ───────────────────────────── */
+
+  --border: 1px solid #000000;
+
+
+  /* ─────────────────────────────
+     MOTION
+     ───────────────────────────── */
+
+  --transition-fast: 120ms ease;
+  --transition-normal: 180ms ease;
 }
